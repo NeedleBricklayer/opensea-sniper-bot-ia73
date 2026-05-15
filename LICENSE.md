@@ -1,4 +1,4 @@
-# 
+# custom NFT Flip Bot for opensea sniper bot | rarity-analysis & trait-analysis offers the most advanced opensea sniper bot, with rarity-analysis and trait-analysis. Ideal for
 
 
 
